@@ -62,6 +62,7 @@
 | **[Trintech (Adra / Cadency)](https://www.trintech.com/)** | **$500+ Million** (Private - Summit Partners Backed) | Custom (~$500 - $750/user/year depending on Adra vs Cadency suite) | 14-day Free Trial for Adra Suite upon request | Financial close automation for SMBs (Adra) and complex global enterprises (Cadency). |
 | **[Numeric](https://www.numeric.io/)** | **$150+ Million** (Private - Founders Fund / Series A) | Free Tier available; Paid plans start at $300/month | **Free Forever Plan** available for small teams (includes month-end task management & basic flux analysis) | Modern AI-native close platform emphasizing automated account reconciliations, flux commentary, and close checklists. |
 | **[SolveXia](https://www.solvexia.com/)** | **$30+ Million** (Private / Bootstrapped) | Standard Tier starts at ~$450/month | 14-day Free Trial with sample data transformation pipelines | Process automation and reconciliation platform for data matching, task scheduling, and audit trail creation. |
+| **[FeeGuard](https://feeguard.dev/)** | Bootstrapped (Veristria) | **EUR 240** one-time remediation audit (or EUR 390 3-tool bundle) | Opt-in Stripe Connect fee-leak preview | Automated Stripe Connect fee-leak detection and reconciliation for refunds, disputes, application fees, and cross-currency slippage. |
 
 ---
 
